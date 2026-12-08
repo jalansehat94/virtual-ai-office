@@ -297,9 +297,9 @@
       "MasAmba"
     ],
     "data": {
-      "unix": 1796702296,
-      "waktu_server": "2026-12-08 11:58:16 WITA",
-      "jam_server_kini": "2026-12-08 11:58:16 WITA",
+      "unix": 1796743110,
+      "waktu_server": "2026-12-08 23:18:30 WITA",
+      "jam_server_kini": "2026-12-08 23:18:30 WITA",
       "mata_uang": "USC",
       "terkoneksi": true,
       "algo_trading": true,
@@ -321,7 +321,7 @@
       "jumlah_posisi": 0,
       "jumlah_pending": 4,
       "pasar_buka": true,
-      "tick_terakhir": "Spot: $3812.20 · Cloud Feed",
+      "tick_terakhir": "Spot: $3809.60 · Cloud Feed",
       "simbol_pasar": "XAUUSDc",
       "posisi": [],
       "pending": [
@@ -356,15 +356,15 @@
           "profit": -119.84
         }
       ],
-      "harga_spot_xau": 3812.2
+      "harga_spot_xau": 3809.6
     }
   },
   "cloud_worker": {
     "status": "active",
-    "last_sync": "2026-12-08 11:58:16 WITA",
-    "unix": 1796702296,
+    "last_sync": "2026-12-08 23:18:30 WITA",
+    "unix": 1796743110,
     "source": "GitHub Actions Autonomous Cloud Worker",
-    "gold_price": 3812.2,
+    "gold_price": 3809.6,
     "btc_price": null
   }
 }
