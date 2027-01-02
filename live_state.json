@@ -297,9 +297,9 @@
       "MasAmba"
     ],
     "data": {
-      "unix": 1798866504,
-      "waktu_server": "2027-01-02 13:08:24 WITA",
-      "jam_server_kini": "2027-01-02 13:08:24 WITA",
+      "unix": 1798893064,
+      "waktu_server": "2027-01-02 20:31:04 WITA",
+      "jam_server_kini": "2027-01-02 20:31:04 WITA",
       "mata_uang": "USC",
       "terkoneksi": true,
       "algo_trading": true,
@@ -361,10 +361,10 @@
   },
   "cloud_worker": {
     "status": "active",
-    "last_sync": "2027-01-02 13:08:24 WITA",
-    "unix": 1798866504,
+    "last_sync": "2027-01-02 20:31:04 WITA",
+    "unix": 1798893064,
     "source": "GitHub Actions Autonomous Cloud Worker",
     "gold_price": 3588.9,
-    "btc_price": null
+    "btc_price": 47032.62
   }
 }
